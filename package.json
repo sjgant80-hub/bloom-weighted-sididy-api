@@ -1,0 +1,43 @@
+{
+  "name": "@ai-native-solutions/bloom-weighted-sididy-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP proxy for bloom-weighted si-didy · REST endpoints for scoring, overlay, and export.",
+  "main": "./server.js",
+  "bin": {
+    "bloom-weighted-sididy-api": "./server.js"
+  },
+  "files": ["server.js", "Dockerfile", "docker-compose.yml", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@ai-native-solutions/bloom-weighted-sididy-sdk": "^1.0.0"
+  },
+  "keywords": [
+    "bloom-weighted-sididy",
+    "sididy",
+    "7-prime-spine",
+    "http",
+    "rest",
+    "sovereign",
+    "estate",
+    "ai-native-solutions"
+  ],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/bloom-weighted-sididy-api.git"
+  },
+  "homepage": "https://github.com/sjgant80-hub/bloom-weighted-sididy-api#readme",
+  "bugs": {
+    "url": "https://github.com/sjgant80-hub/bloom-weighted-sididy-api/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
